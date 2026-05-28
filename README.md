@@ -1,6 +1,6 @@
 # Aditya Singh
 
-MERN Full Stack Developer | Building production-grade products, not just tutorials
+Full Stack Developer focused on building AI-powered and production-grade web applications using the MERN ecosystem, TypeScript, PostgreSQL, Docker, and modern frontend architecture.
 
 ---
 
@@ -20,20 +20,31 @@ MERN Full Stack Developer | Building production-grade products, not just tutoria
 ## 🚀 Featured Projects
 
 ### 🏥 [Healio](https://github.com/adiverse-dev/healio)
-Production-grade telehealth & mental wellness platform built with a full monorepo architecture.
+AI-powered telehealth & mental wellness platform built with scalable monorepo architecture and modern full-stack engineering practices.
 `React 19` `TypeScript` `Node.js` `PostgreSQL` `Docker` `Redis`
 
 ### 🎓 [Sniper Defence Academy](https://www.sniperdefenceacademy.com/en)
-Real client website built and deployed for an educational institution.
+Official educational platform developed and deployed for a real-world client with responsive frontend implementation.
 `JavaScript` `HTML` `CSS`
 
 ### 🧑‍💻 [Portfolio](https://project-a1xut.vercel.app/)
-Engineering case study — 40+ React components, golden-ratio layout, dark/light theme.
+Modern engineering portfolio featuring advanced UI architecture, dark/light theming, animations, and scalable component systems.
 `React` `TypeScript` `TailwindCSS` `Framer Motion`
 
-### 📚 [MERN Daily Practice](https://github.com/adiverse-dev/mern-stack-daily-practice)
-Daily learning log — consistently shipping code every day.
+### 📚 [MERN Engineering Lab](https://github.com/adiverse-dev/mern-stack-daily-practice)
+Daily full-stack engineering practice focused on backend systems, frontend architecture, and consistent product development.
 `MongoDB` `Express` `React` `Node.js`
+
+---
+
+## 📈 Currently Working On
+
+- AI-powered productivity systems
+- Full-stack SaaS architecture
+- Dockerized backend workflows
+- Scalable PostgreSQL database systems
+- Modern UI/UX engineering
+- Real-world automation tools
 
 ---
 
@@ -52,4 +63,6 @@ Daily learning log — consistently shipping code every day.
 
 ---
 
-💼 **Actively seeking Full Stack Developer roles |*
+## 💼 Open To Opportunities
+
+Actively seeking Full Stack Developer opportunities focused on modern web engineering, AI integrations, scalable backend systems, and product development.
