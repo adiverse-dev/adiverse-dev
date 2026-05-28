@@ -65,4 +65,4 @@ Daily full-stack engineering practice focused on backend systems, frontend archi
 
 ## 💼 Open To Opportunities
 
-Actively seeking Full Stack Developer opportunities focused on modern web engineering, AI integrations, scalable backend systems, and product development.
+Open to Full Stack, Frontend, and AI-integrated web engineering opportunities focused on scalable products, modern UI systems, and backend architecture.
