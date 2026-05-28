@@ -52,4 +52,4 @@ Daily learning log — consistently shipping code every day.
 
 ---
 
-💼 **Actively seeking Full Stack Developer roles | Target: Mid 2026**
+💼 **Actively seeking Full Stack Developer roles |*
