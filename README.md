@@ -33,8 +33,8 @@ Daily learning log — consistently building with HTML, CSS, JS, React, Node, Ex
 
 ## 📊 GitHub Stats
 
-![Aditya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adiverse-dev&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adiverse-dev&layout=compact&theme=dark&hide_border=true)
+![Aditya's GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=adiverse-dev&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=adiverse-dev&layout=compact&theme=dark&hide_border=true))
 
 ---
 
